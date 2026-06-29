@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+    android:orientation="vertical"
+    android:background="@color/bg"
+
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:padding="20dp"
+            android:orientation="vertical"
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+
+            <LinearLayout
+                android:background="@drawable/card_bg"
+                android:orientation="vertical"
+
+                android:layout_width="match_parent"
+                android:layout_height="180dp">
+
+
+                <TextView
+                    android:text="이번 달 소비"
+                    android:textSize="18sp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+
+                <TextView
+                    android:text="₩432,100"
+                    android:textSize="32sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="20dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+            </LinearLayout>
+
+
+            <Button
+                android:id="@+id/btnAdd"
+                android:text="💳 소비 입력"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/button_black"
+
+                android:layout_marginTop="25dp"
+
+                android:layout_width="match_parent"
+                android:layout_height="55dp"/>
+
+
+            <Button
+                android:id="@+id/btnHistory"
+                android:text="📜 소비 내역"
+                android:background="@drawable/card_bg"
+
+                android:layout_marginTop="15dp"
+
+                android:layout_width="match_parent"
+                android:layout_height="55dp"/>
+
+
+            <Button
+                android:id="@+id/btnReport"
+                android:text="📊 분석 리포트"
+                android:background="@drawable/card_bg"
+
+                android:layout_marginTop="15dp"
+
+                android:layout_width="match_parent"
+                android:layout_height="55dp"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+
+        android:id="@+id/bottomNav"
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        app:menu="@menu/bottom_menu"/>
+
+
+</LinearLayout>
